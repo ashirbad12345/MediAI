@@ -1,0 +1,59 @@
+PROJECT SETUP GUIDE
+
+-------------------------------
+STEP 1: Generate Gemini API Key
+-------------------------------
+Generate the Gemini API key and store it in a .env file.
+
+Example:
+
+GEMINI_API_KEY="XXXXXXXXXXXXXXXXXXXXXXXX"
+
+
+-----------------------------------------------
+STEP 2: Create and Activate Virtual Environment
+-----------------------------------------------
+
+1. Create virtual environment:
+
+python -m venv myenv
+
+2. Activate virtual environment:
+
+Windows (CMD):
+myenv\Scripts\activate
+
+Windows (PowerShell):
+myenv\Scripts\Activate.ps1
+
+Linux/macOS:
+source myenv/bin/activate
+
+
+-------------------------------
+STEP 3: Install Dependencies
+-------------------------------
+
+Install all dependencies from requirements.txt:
+
+pip install -r requirements.txt
+
+
+-------------------------------
+STEP 4: Run the Application
+-------------------------------
+
+After completing all the above steps, run:
+
+python -m uvicorn fast_api_file:api --reload --reload-exclude "*.db"
+
+
+-------------------------------
+FINAL FLOW SUMMARY
+-------------------------------
+
+1. Add API key to .env
+2. Create virtual environment
+3. Activate environment
+4. Install dependencies
+5. Run the Application
